@@ -1,0 +1,25 @@
+#include <iostream>
+
+int main() {
+    double num1, num2;
+
+    std::cout << "--- Calculadora de Súper Héroes ---" << std::endl;
+    std::cout << "Ingresa el primer número: ";
+    std::cin >> num1;
+    std::cout << "Ingresa el segundo número: ";
+    std::cin >> num2;
+
+    std::cout << "\nResultados poderosos:" << std::endl;
+    std::cout << "Suma: " << num1 + num2 << std::endl;
+    std::cout << "Resta: " << num1 - num2 << std::endl;
+    std::cout << "Multiplicación: " << num1 * num2 << std::endl;
+    
+    // Verificamos que no se divida entre cero
+    if (num2 != 0) {
+        std::cout << "División: " << num1 / num2 << std::endl;
+    } else {
+        std::cout << "División: ¡No se puede dividir por cero, incluso para un héroe!" << std::endl;
+    }
+
+    return 0;
+}
