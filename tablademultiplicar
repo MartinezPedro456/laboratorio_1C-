@@ -1,0 +1,16 @@
+#include <iostream>
+
+int main() {
+    int tabla = 5;
+
+    std::cout << "--- Tabla de Multiplicar Ninja del " << tabla << " ---" << std::endl;
+
+    // El bucle 'for' se repite del 1 al 10
+    for (int i = 1; i <= 10; i++) {
+        std::cout << tabla << " x " << i << " = " << tabla * i << std::endl;
+    }
+
+    std::cout << "\n¡Misión cumplida, Ninja!" << std::endl;
+
+    return 0;
+}
