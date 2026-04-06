@@ -1,0 +1,17 @@
+#include <iostream>
+#include <string> // Necesario para usar variables de texto
+
+int main() {
+    std::string nombre;
+
+    std::cout << "¿Cómo te llamas, futuro programador?: ";
+    // getline permite leer el nombre completo incluso con espacios
+    std::getline(std::cin, nombre);
+
+    std::cout << "\n***********************************" << std::endl;
+    std::cout << "¡¡¡ " << nombre << " está en el escenario !!!" << std::endl;
+    std::cout << "      ¡Bienvenido al mundo del código!" << std::endl;
+    std::cout << "***********************************" << std::endl;
+
+    return 0;
+}
